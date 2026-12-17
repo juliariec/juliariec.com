@@ -1,6 +1,6 @@
 ---
 title: "About"
-date: "2026-01-31"
+date: "2026-12-17"
 description: "About Julia, the author of this blog."
 category: ""
 type: "page"
@@ -8,7 +8,7 @@ type: "page"
 
 I'm Julia Rodenburg, the author and developer of this blog. I created this site in April 2021, but I've blogged sporadically on various platforms (Blogger, WordPress) since 2008.
 
-I update my [/now](/now) page with what I'm up to. For the last three and a half years, I've been living in New York City and working as a software engineer; prior to that, I lived in Toronto.
+I live in Toronto with my husband Andrew, and I update my [/now](/now) page with what I'm up to.
 
 ### Interests
 

@@ -1,15 +1,14 @@
 ---
 title: "Now"
-date: "2026-01-31"
+date: "2026-12-17"
 description: "What I'm currently up to."
 category: ""
 type: "page"
 ---
 
-- Living in Brooklyn and working as a software engineer.
-- Hosting a weekly games night series for the winter.
-- Learning some new lentil soup recipes.
-- Enjoying the opportunity to read a lot on my commute.
+- Living in Toronto and taking a brief career break.
+- Settling into our new home and learning about interior design.
+- Reconnecting with our Canadian friends and family!
 
 &nbsp;
 
